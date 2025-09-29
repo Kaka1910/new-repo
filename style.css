@@ -1,0 +1,1071 @@
+/* =====================
+   Reset
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fafafa;
+}
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* =====================
+   Navbar
+===================== */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+.navbar .logo img {
+  width: 140px;
+  object-fit: contain;
+}
+.navbar .menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.navbar .menu li a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  transition: 0.3s;
+}
+.navbar .menu li a:hover {
+  color: #d8b74f;
+  transform: scale(1.1);
+}
+
+/* =====================
+   Hero
+===================== */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)),
+              url('[coloque o link da imagem aqui]') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+.hero-content h1 {
+  font-size: 3.5rem;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.445);
+}
+.hero-content .slogan {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+  font-style: italic;
+  color: #ffffff;
+  text-shadow: 1px 1px 6px rgba(255, 255, 255, 0.5);
+}
+.botoes .btn {
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: all 0.4s ease;
+  /* Adicionado: Cor do texto padrão para botões claros */
+  color: rgb(0, 0, 0); 
+}
+.botoes .btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.4);
+}
+
+/* =====================
+   Botões gerais
+===================== */
+.btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  /* Garante que o texto seja preto em botões claros */
+  color: rgb(255, 255, 255); 
+}
+/* Aplica o "branco mais escuro" (#CCCCCC) a todos os botões do hero */
+
+
+
+.btn.gold, .btn.insta, .btn.whats { 
+  background: #ffffff; /* Cinza claro */
+  color: rgb(0, 0, 0); 
+}
+
+
+
+
+.btn:hover {
+  transform: scale(1.07);
+  /* Sombra (box-shadow) no hover */
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.3); 
+}
+
+/* =====================
+   Sobre
+===================== */
+.sobre p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+
+/* =====================
+  Reset (REVISADO)
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* A fonte 'Poppins' ou similar dará um toque moderno e limpo */
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.6;
+  color: #ffffff; /* Cor do texto padrão para o fundo escuro */
+  background: #1a1a1a; /* Fundo escuro padrão para consistência */
+}
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+section {
+  /* Padding base mantido, será sobrescrito se necessário */
+  padding: 60px 20px;
+  text-align: center;
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+/* =====================
+    Navbar (UNIFICADO)
+===================== */
+/* ... (Estilos da Navbar não alterados, apenas unificado cor hover para #d8b74f) ... */
+.navbar .menu li a:hover {
+  color: #d8b74f; /* Ouro/Cobre */
+  transform: scale(1.1);
+}
+
+
+/* =====================
+  Botões gerais (UNIFICADO)
+===================== */
+/* ... (Estilos de Botões não alterados, apenas unificado cor gold para #d8b74f) ... */
+.btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  /* Adiciona a cor de texto padrão (preto) para botões claros */
+  color: rgb(255, 255, 255); 
+}
+
+
+
+
+
+
+
+
+
+
+/* =====================
+  Serviços (FINALIZADO E HARMONIZADO)
+===================== */
+.servicos {
+  background: #1a1a1a;
+  /* Espaçamento ajustado para não colar na seção de Produtos */
+  padding: 80px 20px 120px 20px; 
+}
+.servicos h2 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #f0f0f0;
+}
+.servicos h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #d8b74f;
+  margin: 15px auto 0;
+  border-radius: 5px;
+}
+.descricao-servicos {
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+  color: #b0b0b0;
+}
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px; /* Aumento do gap para harmonia com Produtos */
+}
+.servico-card {
+  background: #2c2c2c;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  border: 1px solid #3a3a3a;
+  transition: all 0.4s ease;
+  text-align: center;
+}
+.servico-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+  border-color: #d8b74f;
+}
+.servico-card h3 {
+  font-size: 1.4em;
+  margin-bottom: 10px;
+  color: #d8b74f;
+}
+.servico-card .preco {
+  display: block;
+  font-size: 1.6rem;
+  color: #f0f0f0;
+  font-weight: bold;
+}
+.servico-card .tempo {
+  display: block;
+  font-size: 0.95rem;
+  color: #888;
+  margin-top: 5px;
+}
+
+
+/* =====================
+  Produtos (FINALIZADO E HARMONIZADO)
+===================== */
+.produtos-barbearia-moderna {
+  background-color: #1a1a1a;
+  /* Padding superior reduzido para manter a distância de 160px entre o final dos cards de serviço e o título */
+  padding: 40px 20px 80px 20px; 
+  font-family: 'Poppins', sans-serif;
+  color: #f0f0f0;
+}
+
+.section-title-moderno {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.8em;
+  font-weight: 700;
+  color: #f0f0f0;
+  letter-spacing: 2px;
+}
+
+.section-title-moderno::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #d8b74f;
+  margin: 15px auto 0;
+  border-radius: 5px;
+}
+
+/* Layout da Grade */
+.produtos-grid-moderno {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Estilo do Card Individual */
+.produto-card-moderno {
+  background-color: #2c2c2c;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.produto-card-moderno:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+  border-color: #d8b74f;
+}
+
+/* Tipografia do Produto */
+.produto-nome {
+  font-size: 1.5em;
+  color: #d8b74f;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.produto-descricao {
+  font-size: 0.9em;
+  color: #b0b0b0;
+  flex-grow: 1;
+  margin-bottom: 20px;
+  line-height: 1.4;
+  min-height: 70px;
+}
+
+/* Detalhes (Preço e Botão) */
+.produto-detalhes {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #3a3a3a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.produto-preco {
+  display: block;
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #f0f0f0;
+}
+
+/* Botão de Detalhes (Sutil) */
+.btn-detalhes {
+  text-decoration: none;
+  color: #d8b74f;
+  border: 1px solid #d8b74f;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-detalhes:hover {
+  background-color: #d8b74f;
+  color: #2c2c2c;
+}
+
+/* Responsividade para Telas Menores */
+@media (max-width: 768px) {
+  .servicos-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+  .produtos-grid-moderno {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+  .servicos h2, .section-title-moderno {
+    font-size: 2.2em;
+  }
+}
+
+
+
+
+/* =====================
+   Produtos
+===================== */
+/* Definições Globais e Título */
+.produtos-barbearia-moderna {
+    padding: 80px 20px;
+    background-color: #1a1a1a; /* Fundo escuro (preto ou cinza muito escuro) para elegância */
+    font-family: 'Poppins', sans-serif; /* Use uma fonte moderna e sem serifa */
+    color: #f0f0f0; /* Texto claro */
+}
+
+.section-title-moderno {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #f0f0f0;
+    letter-spacing: 2px;
+}
+
+.section-title-moderno::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #d8b74f; /* Ouro/Cobre sutil para um toque premium */
+    margin: 15px auto 0;
+    border-radius: 5px;
+}
+
+/* Layout da Grade */
+.produtos-grid-moderno {
+    display: grid;
+    /* Grid de 4 colunas em telas grandes, responsivo */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px; /* Espaçamento uniforme e generoso */
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Estilo do Card Individual */
+.produto-card-moderno {
+    background-color: #2c2c2c; /* Cinza escuro no card para profundidade */
+    border: 1px solid #3a3a3a;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4); /* Sombra intensa para contraste */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.produto-card-moderno:hover {
+    transform: translateY(-8px); /* Efeito de 'levantar' mais pronunciado */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+    border-color: #d8b74f; /* Destaque na borda ao passar o mouse */
+}
+
+/* Tipografia do Produto */
+.produto-nome {
+    font-size: 1.5em;
+    color: #d8b74f; /* Nome do produto em destaque (Ouro/Cobre) */
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.produto-descricao {
+    font-size: 0.9em;
+    color: #b0b0b0;
+    flex-grow: 1;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    min-height: 70px; /* Garante que todos os cards tenham altura similar */
+}
+
+/* Detalhes (Preço e Botão) */
+.produto-detalhes {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #3a3a3a; /* Linha de separação */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.produto-preco {
+    display: block;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #f0f0f0; /* Preço em branco puro para forte contraste */
+}
+
+/* Botão de Detalhes (Sutil) */
+.btn-detalhes {
+    text-decoration: none;
+    color: #d8b74f;
+    border: 1px solid #d8b74f;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-detalhes:hover {
+    background-color: #d8b74f;
+    color: #2c2c2c; /* Inverte as cores no hover */
+}
+
+/* Responsividade para Telas Menores */
+@media (max-width: 768px) {
+    .produtos-grid-moderno {
+        /* Muda para 2 colunas no tablet */
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
+    .section-title-moderno {
+        font-size: 2.2em;
+    }
+}
+
+
+
+
+
+
+
+
+/* =====================
+  Barbeiros (CSS AJUSTADO PARA O NOVO HTML)
+===================== */
+.barbeiros {
+  background: #1a1a1a;
+  padding: 120px 20px;
+}
+.barbeiros h2 {
+  font-size: 2.8rem;
+  color: #f0f0f0;
+  margin-bottom: 50px;
+}
+.barbeiros h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #d8b74f;
+    margin: 15px auto 0;
+    border-radius: 5px;
+}
+.barbeiros .cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.barbeiros .card {
+  background: #2c2c2c;
+  padding: 30px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  border: 1px solid #3a3a3a;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease; /* Adicionado border-color */
+  display: flex; /* Adicionado para alinhar conteúdo verticalmente */
+  flex-direction: column; /* Organiza imagem e info em coluna */
+  justify-content: space-between; /* Empurra o social para baixo */
+}
+.barbeiros .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+  border-color: #d8b74f;
+}
+.barbeiros img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #d8b74f;
+  object-fit: cover;
+  margin: 0 auto 20px auto; /* Centraliza a imagem e adiciona margin-bottom */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.barbeiros img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.8);
+}
+.barbeiro-info { /* Nova classe para agrupar nome e descrição */
+    flex-grow: 1; /* Faz com que ocupe o espaço disponível */
+    margin-bottom: 20px; /* Espaçamento antes dos links sociais */
+}
+.barbeiro-info h3 {
+    color: #d8b74f;
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+.barbeiro-info p {
+    color: #b0b0b0;
+    font-size: 1em;
+    min-height: 40px; /* Garante altura mínima para a descrição */
+}
+
+/* Estilo para o link do Instagram */
+.social-links {
+    margin-top: auto; /* Empurra os links sociais para o final do card */
+    padding-top: 15px; /* Espaçamento do conteúdo superior */
+    border-top: 1px solid #3a3a3a; /* Linha divisória */
+}
+.instagram-btn {
+    display: inline-flex; /* Para alinhar ícone e texto */
+    align-items: center;
+    text-decoration: none;
+    background-color: #E1306C; /* Cor oficial do Instagram */
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.95em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.instagram-btn i {
+    margin-right: 8px; /* Espaçamento entre o ícone e o texto */
+    font-size: 1.2em;
+}
+.instagram-btn:hover {
+    background-color: #c7295d; /* Tom mais escuro no hover */
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .barbeiros .card {
+    width: 90%;
+  }
+}
+
+
+
+
+
+
+
+/* =====================
+   Galeria
+===================== */
+.galeria h2 {
+  margin-bottom: 30px;
+}
+.galeria .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+.galeria img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* =====================
+   Contato
+===================== */
+.contato h2 {
+  margin-bottom: 15px;
+}
+.contato p {
+  margin-bottom: 20px;
+}
+.contato .btn {
+  display: inline-block;
+}
+
+/* =====================
+   Rodapé
+===================== */
+.footer {
+  background: #000000;
+  color: #ffffff;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.footer-logo h3 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+.footer-logo p {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+.footer-social {
+  display: flex;
+  gap: 20px;
+}
+.footer-social a {
+  color: #eee;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+.footer-social a:hover {
+  color: #d4a017;
+  transform: scale(1.2);
+}
+.footer-bottom {
+  margin-top: 25px;
+  font-size: 0.85rem;
+  color: #888;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+
+/* =====================
+   Responsividade geral
+===================== */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+  .navbar .menu {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  /* Hero */
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  .hero-content .slogan {
+    font-size: 1rem;
+  }
+  .botoes .btn {
+    width: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  /* Seções */
+  section {
+    padding: 40px 15px;
+  }
+
+  /* Serviços e Produtos */
+  .servicos-grid, .produtos-grid-moderno {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .servicos h2, .section-title-moderno {
+    font-size: 2em;
+  }
+
+  /* Barbeiros */
+  .barbeiros .card {
+    width: 90%;
+  }
+
+  /* Galeria */
+  .galeria .grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* ================================================== */
+/* CODIGO NOVO ADICIONADO POR ULTIMO CSS RESPONSIVO FINAL PARA CELULARES (max-width: 768px)  */
+/* ================================================== */
+
+/* 1. Oculta o botão hambúrguer no desktop (estilo base) */
+.menu-toggle {
+    display: none; 
+}
+
+@media (max-width: 768px) {
+    
+    /* --- NAVBAR E HAMBÚRGUER --- */
+    .navbar {
+        padding: 15px 20px;
+        /* Altera para alinhar logo à esquerda e menu-toggle à direita */
+        justify-content: space-between; 
+        align-items: center;
+    }
+    .navbar .logo img {
+        width: 100px; /* Reduz o logo */
+    }
+
+    /* Mostra o botão hambúrguer e estiliza */
+    .menu-toggle {
+        display: block; 
+        background: none;
+        border: none;
+        color: white;
+        font-size: 28px; /* Ícone maior */
+        cursor: pointer;
+        z-index: 20;
+    }
+
+    /* Oculta e posiciona o Menu fora da tela */
+    .navbar .menu {
+        position: fixed;
+        top: 0;
+        right: -100%; /* Move para fora da tela */
+        width: 75%;
+        max-width: 300px;
+        height: 100vh;
+        background-color: #1a1a1ae6; /* Fundo escuro com leve transparência */
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start; /* Alinha links à esquerda no menu */
+        gap: 30px;
+        padding: 40px;
+        transition: right 0.3s ease-in-out;
+        z-index: 15;
+    }
+    
+    /* Regra ativada pelo JavaScript para mostrar o menu */
+    .navbar .menu.active {
+        right: 0; 
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.4);
+    }
+    
+    .navbar .menu li a {
+        font-size: 1.2rem;
+        display: block;
+        padding: 5px 0;
+        border-bottom: 1px solid #333; /* Linha sutil de separação */
+    }
+
+    /* --- HERO CONTENT --- */
+    .hero-content {
+        padding-top: 150px; 
+    }
+    .hero-content h1 {
+        font-size: 2.5rem; 
+        margin: 0 10px 15px; /* Adiciona margem lateral para evitar corte */
+    }
+    .hero-content .slogan {
+        font-size: 1.1rem;
+        padding: 0 15px;
+    }
+
+    /* Botões (Agende, Insta, Whats) */
+    .hero-content .botoes {
+        display: flex;
+        flex-direction: column; /* Empilha verticalmente */
+        gap: 15px;
+        width: 90%; /* Ocupa mais largura */
+        max-width: 350px;
+        margin: 20px auto 0;
+    }
+    .botoes .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* --- SEÇÕES GERAIS --- */
+    section {
+        padding: 40px 15px; /* Reduz o padding vertical */
+    }
+    h2 {
+        font-size: 2.2rem !important; /* Força o tamanho do título */
+    }
+    
+    /* --- SERVIÇOS E PRODUTOS --- */
+    .servicos-grid, 
+    .produtos-grid-moderno {
+        /* Muda para 1 coluna no celular para melhor leitura */
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+
+    /* Ajuste fino dos cards de Serviço */
+    .servico-card {
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .servico-card h3 {
+        width: 100%; 
+        text-align: left;
+        margin-bottom: 5px;
+        font-size: 1.2em;
+    }
+    .servico-card .preco {
+        font-size: 1.4rem;
+    }
+    .servico-card .tempo {
+        font-size: 0.9rem;
+    }
+    
+    /* Ajuste fino dos cards de Produto */
+    .produto-descricao {
+        min-height: auto; /* Remove altura mínima fixa no mobile */
+    }
+    .produto-detalhes {
+        flex-direction: column; /* Empilha preço e botão no mobile */
+        align-items: center;
+        gap: 10px;
+    }
+    .btn-detalhes {
+        width: 100%;
+    }
+
+
+    /* --- BARBEIROS --- */
+    .barbeiros .cards {
+        flex-direction: column; /* Força empilhamento */
+        align-items: center;
+    }
+    .barbeiros .card {
+        width: 100%; 
+        max-width: 350px; /* Limita a largura do card para não ficar muito largo */
+        padding: 20px;
+    }
+
+    /* --- GALERIA --- */
+    .galeria .grid {
+        grid-template-columns: 1fr; /* 1 imagem por linha */
+    }
+
+    /* --- RODAPÉ --- */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-social {
+        justify-content: center;
+    }
+}
+
+
+
+
+
+/*
+
+ =====================
+   Seção Produtos Melhorada
+===================== 
+.produtos {
+  padding: 100px 20px;
+  background-color: #f9f9f9;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.produtos h2 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.descricao-produtos {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #555;
+  margin-bottom: 60px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 35px;
+  justify-items: center;
+}
+
+ Cards 
+.produto-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.produto-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.produto-card .preco {
+  font-size: 1.25rem;
+  color: #e63946;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+ Descrição do efeito do produto 
+.produto-card::after {
+  content: attr(data-efeito);
+  display: block;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+  margin-top: 5px;
+  min-height: 50px;
+}
+
+ Hover effects 
+.produto-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+.produto-card:hover::after {
+  color: #000;
+  font-weight: 500;
+}
+
+ Responsividade 
+@media (max-width: 768px) {
+  .produtos {
+    padding: 60px 20px;
+  }
+
+  .produtos h2 {
+    font-size: 2.2rem;
+  }
+
+  .descricao-produtos {
+    font-size: 1rem;
+    margin-bottom: 40px;
+  }
+}
+
+
+*/
